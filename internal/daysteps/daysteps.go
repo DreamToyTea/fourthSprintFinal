@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"go1fl-4-sprint-final/internal/spentcalories"
+	"fourthSprintFinal/internal/spentcalories"
 )
 
 const (
